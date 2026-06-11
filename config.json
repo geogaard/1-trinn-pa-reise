@@ -1,0 +1,17 @@
+{
+  "home": {
+    "name": "Rollsløkken skole",
+    "lon": 11.06798,
+    "lat": 60.7945
+  },
+  "defaultTheme": "dark",
+  "defaultSpeed": 1,
+  "automaticMode": true,
+  "fullReturnEvery": 4,
+  "fullReturnFirst": 3,
+  "fullReturnIds": ["syria"],
+  "finale": {
+    "eyebrow": "For en reise",
+    "text": "{count} reisemål, 29 elever og ett fantastisk skoleår."
+  }
+}

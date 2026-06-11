@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1. trinn på reise</title>
+    <script src="https://unpkg.com/cesium@1.133.0/Build/Cesium/Cesium.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/cesium@1.133.0/Build/Cesium/Widgets/widgets.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="cesiumContainer"></main>
+
+    <section class="intro-card visible" id="introCard" aria-hidden="false">
+      <span class="eyebrow">Rollsløkken skole</span>
+      <h1>1. trinn på reise</h1>
+      <p>Et skoleår med lek, læring og eventyrbriller</p>
+      <button id="introButton" type="button" class="intro-button">Start reisen</button>
+    </section>
+
+    <section class="destination-card" id="destinationCard">
+      <div class="card-heading">
+        <span class="flag" id="destinationFlag" aria-hidden="true">🇫🇷</span>
+        <div>
+          <div class="step" id="stepLabel">Stopp 1 av 16</div>
+          <h2 id="destinationName">Frankrike</h2>
+        </div>
+      </div>
+      <p class="meta" id="destinationMeta">Paris · Uke 38 · Europa</p>
+      <p class="activity" id="destinationActivity">Aktivitet: Rammelek</p>
+      <blockquote id="destinationQuote">«Vi leker oss til Frankrike.»</blockquote>
+    </section>
+
+    <section class="finale-card" id="finaleCard" aria-hidden="true">
+      <span class="eyebrow" id="finaleEyebrow">For en reise</span>
+      <h2 id="finaleText">16 reisemål, 29 elever og ett fantastisk skoleår.</h2>
+    </section>
+
+    <nav class="controls" aria-label="Presentasjonskontroller">
+      <button id="previousButton" type="button" aria-label="Forrige stopp">←</button>
+      <button id="playButton" type="button" class="primary">Start reisen</button>
+      <button id="nextButton" type="button" aria-label="Neste stopp">→</button>
+      <button id="modeButton" type="button">Auto</button>
+      <select id="speedSelect" aria-label="Hastighet">
+        <option value="0.8">Rolig</option>
+        <option value="1" selected>Normal</option>
+        <option value="1.3">Rask</option>
+      </select>
+      <button id="themeButton" type="button">Kart: Mørk</button>
+      <button id="fullscreenButton" type="button">Fullskjerm</button>
+      <button id="overviewButton" type="button">Oversikt</button>
+    </nav>
+
+    <div class="progress-shell" aria-hidden="true">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

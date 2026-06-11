@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rediger reisemål</title>
+    <link rel="stylesheet" href="./editor.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <span>Rollsløkken skole</span>
+        <h1>Rediger reisemål</h1>
+        <p>Dra kortene for å endre rekkefølge. Endringer eksporteres som destinations.json.</p>
+      </div>
+      <nav>
+        <a href="./">Åpne presentasjonen</a>
+        <button id="addButton" type="button">Legg til reisemål</button>
+        <button id="exportButton" type="button" class="primary">Eksporter JSON</button>
+      </nav>
+    </header>
+
+    <main>
+      <aside>
+        <h2>Rekkefølge</h2>
+        <ol id="destinationList"></ol>
+      </aside>
+
+      <form id="destinationForm">
+        <div class="form-heading">
+          <div>
+            <span id="positionLabel">Stopp 1</span>
+            <h2 id="formTitle">Frankrike</h2>
+          </div>
+          <button id="deleteButton" type="button" class="danger">Slett</button>
+        </div>
+
+        <div class="grid">
+          <label>ID<input name="id" required /></label>
+          <label>Flagg eller symbol<input name="flag" required /></label>
+          <label>Land/region<input name="name" required /></label>
+          <label>Representativ by<input name="city" required /></label>
+          <label>Uke<input name="week" required /></label>
+          <label>Verdensdel
+            <select name="region" required>
+              <option>Europa</option>
+              <option>Afrika</option>
+              <option>Asia</option>
+              <option>Nord-Amerika</option>
+              <option>Sør-Amerika</option>
+              <option>Oseania</option>
+            </select>
+          </label>
+          <label>Lengdegrad<input name="lon" type="number" step="any" required /></label>
+          <label>Breddegrad<input name="lat" type="number" step="any" required /></label>
+        </div>
+
+        <label>Aktivitet<input name="activity" required /></label>
+        <label>Sitat fra læringsplanen<textarea name="quote" rows="4" required></textarea></label>
+        <p class="status" id="status"></p>
+      </form>
+    </main>
+
+    <script type="module" src="./editor.js"></script>
+  </body>
+</html>
